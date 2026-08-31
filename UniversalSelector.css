@@ -1,0 +1,9 @@
+/* Universal Selector */
+* {
+    color: blue;
+}
+
+/* Element Selector */
+h1 {
+    color: red;
+}
